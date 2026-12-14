@@ -1,0 +1,8 @@
+    [{"name": "MY SERVER",
+    "color": "FF0000",
+    "status": 0,
+    "recommend": true,
+    "newstatus": true,
+    "edgar_host": "188.127.241.8",
+    "edgar_port": 1525,
+    "id": 1}]
